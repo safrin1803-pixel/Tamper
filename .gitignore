@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Python cache & local runtime database
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+
+# Environment & IDE
+.env
+.env.*
+.vscode/
+.idea/
