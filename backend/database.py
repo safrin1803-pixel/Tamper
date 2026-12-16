@@ -8,7 +8,11 @@ import sqlite3
 from contextlib import contextmanager
 from typing import Any, Dict, List, Optional
 
-DB_PATH = os.path.join(os.path.dirname(__file__), "trustweigh.db")
+DB_PATH = (
+    "/tmp/trustweigh.db"
+    if os.environ.get("VERCEL")
+    else os.path.join(os.path.dirname(__file__), "trustweigh.db")
+)
 GENESIS_HASH = "0" * 64
 
 
